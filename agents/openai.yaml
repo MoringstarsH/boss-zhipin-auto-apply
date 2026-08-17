@@ -1,0 +1,7 @@
+interface:
+  display_name: "BOSS 自动沟通"
+  short_description: "初始化个人求职画像，匹配 BOSS 岗位并安全沟通"
+  default_prompt: "Use $boss-zhipin-auto-apply to initialize or verify my job-search profile, match BOSS jobs against it, and communicate only with confirmed suitable roles."
+
+policy:
+  allow_implicit_invocation: true
